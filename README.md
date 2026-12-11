@@ -17,7 +17,7 @@ B站：@syllo椭圆 出品的《崩坏：星穹铁道》配速工具箱。
 
 1. 到 [Releases](https://github.com/Ca5tor1ce-vesna/feifeifox-toolbox/releases) 下载最新的 `feifeifox-toolbox-v版本号-portable.zip`（免安装版）。
 2. 解压到任意文件夹（路径带中文或空格也没问题）。
-3. 双击 `FeifeiFoxToolbox.exe`。不用安装任何东西（用 Windows 自带的 WebView2 显示界面）。
+3. 双击 `FeifeiFoxToolbox.exe`。一般不用另外安装任何东西（界面用微软的 WebView2 显示，Windows 10/11 多数自带）；少数电脑缺 WebView2，工具箱会提示，按提示装上即可。
 
 也可以在 B站 直接打开网页版（B站 Toy），不用下载；网页版的存档在浏览器里，换设备前点侧栏底部的「存档」（手机在「更多」里），用「导出存档」备份。
 
