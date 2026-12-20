@@ -79,4 +79,4 @@ Windows 版和网页版都提供工具箱账号，可用于排轴委托和在线
 ## 链接与致谢
 
 - 作者 B站：[syllo椭圆](https://space.bilibili.com/5406068)、[我星第一神经](https://space.bilibili.com/395882974)、[素帕蜗牛](https://space.bilibili.com/14451336)
-- 代码贡献：[syllo椭圆](https://space.bilibili.com/5406068) · [我星第一神经](https://space.bilibili.com/395882974) · [素帕蜗牛](https://space.bilibili.com/14451336)
+- 代码贡献：[syllo椭圆](https://space.bilibili.com/5406068) · [我星第一神经](https://space.bilibili.com/395882974) · [素帕蜗牛](https://space.bilibili.com/14451336) · [二滴twice_drop](https://space.bilibili.com/620077187) · [StarScar_夏风](https://space.bilibili.com/2080328242)
